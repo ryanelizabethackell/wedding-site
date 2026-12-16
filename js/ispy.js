@@ -79,7 +79,17 @@
       paint();
       if (state.found.indexOf(id) < 0 && state.clue) bump(pc, 'no');
     }
+    flash(id);
     save();
+  }
+  // show the caption briefly, then fade it so it never sits over other pieces
+  var capTimers = {};
+  function flash(id) {
+    var c = caps[id]; if (!c) return;
+    Object.keys(caps).forEach(function (k) { if (k !== id) { caps[k].classList.remove('show'); clearTimeout(capTimers[k]); } });
+    c.classList.add('show');
+    clearTimeout(capTimers[id]);
+    capTimers[id] = setTimeout(function () { c.classList.remove('show'); }, 1600);
   }
   function bump(pc, cls) {
     pc.classList.remove('yes', 'no'); void pc.offsetWidth; pc.classList.add(cls);
