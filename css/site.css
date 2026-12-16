@@ -71,6 +71,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:2p
 .fmail{color:var(--ink)}
 .logo img,.flogo img{width:100%}
 .spiral,.daff{pointer-events:none}
+.note{z-index:3}
 .p a.hname{pointer-events:auto;color:inherit;text-decoration:none;cursor:pointer}
 .p a.hname:hover,.p a.hname:focus-visible{text-decoration:none}
 .pola img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -268,3 +269,5 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .ft-green .fmail{left:calc(8.00cqw + 78px);top:calc(38.65cqw - 9px);white-space:nowrap}
   .pg-home .ft{padding-top:0!important}
 }
+
+@media (max-width:900px){.pg-travel .note{margin:22px var(--gr) 0 var(--gl);max-width:300px}}
