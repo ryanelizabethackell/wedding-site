@@ -235,7 +235,7 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .pg-rsvp .stage{min-height:100svh;display:flex;flex-direction:column}
   .pg-rsvp .bd{flex:1 0 auto;min-height:128vw;overflow:clip}
   .pg-rsvp .hero{position:static;--fit:1220;--gut:22px;width:auto;height:auto;margin:0}
-  .pg-rsvp .hero h1{position:relative;left:auto;top:auto;z-index:1;margin:20px 0 0 22px;height:calc(752 * var(--u))}
+  .pg-rsvp .hero h1{position:relative;left:auto;top:auto;z-index:1;margin:20px 0 0 22px;height:calc(680 * var(--u))}
   .pg-rsvp .hero img{left:12px;top:auto;bottom:0;width:auto;max-width:none;height:min(calc(100% - 20px - 235 * var(--u)),112vw)}
 }
 
