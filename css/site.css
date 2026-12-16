@@ -51,6 +51,7 @@ p a{text-decoration:underline;text-decoration-thickness:max(1px,.06em);text-unde
 
 /* ink with the grain the Figma text has */
 .ink{color:var(--c,var(--ink))}
+.hd .t.ink,.ft .t.ink{--c:var(--ink)!important}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .ink{background:url(../img/grain-ink.webp) 0 0/128px 128px,var(--c,var(--ink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 }
@@ -67,7 +68,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:2p
 .ft-yellow{background-image:url(../img/tiles-yellow.webp)}
 .ft-blue{background-image:url(../img/tiles-blue.webp)}
 .ft-green{background-image:url(../img/tiles-green.webp)}
-.fmail{color:var(--black)}
+.fmail{color:var(--ink)}
 .logo img,.flogo img{width:100%}
 .spiral,.daff{pointer-events:none}
 .p a.hname{pointer-events:auto;color:inherit;text-decoration:none;cursor:pointer}
