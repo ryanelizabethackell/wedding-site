@@ -270,4 +270,4 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .pg-home .ft{padding-top:0!important}
 }
 
-@media (max-width:900px){.pg-travel .note{margin:22px var(--gr) 0 var(--gl);max-width:300px}}
+@media (max-width:900px){.pg-travel .note{margin:22px var(--gr) 0 var(--gl);max-width:260px;font-size:12px;line-height:1.45}}
