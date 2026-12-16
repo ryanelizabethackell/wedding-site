@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I Spy | Ryan and Ian</title>
+<meta name="description" content="I spy with my little eye: a wall of Ryan and Ian’s keepsakes to drag around and find.">
+<meta property="og:title" content="I Spy | Ryan and Ian">
+<meta property="og:description" content="I spy with my little eye: a wall of Ryan and Ian’s keepsakes to drag around and find.">
+<meta name="theme-color" content="#b9cdea">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="preload" href="fonts/paloma.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/courier-prime.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="page pg-ispy">
+<div class="stage" style="--H:2633">
+  <header class="hd">
+    <a class="s logo" style="--x:18;--y:26;--w:112" href="index.html" aria-label="Ryan and Ian, home"><img src="img/logo.webp" alt="" width="448" height="312"></a>
+    <div class="rail" aria-hidden="true">
+      <span class="s t ink vert" style="--x:48;--y:144;--c:#000">09.25.2027</span>
+      <img class="s coin" style="--x:44;--y:333;--w:30" src="img/coin.webp" alt="" width="120" height="124">
+      <span class="s t ink vert" style="--x:48;--y:433;--c:#000">NOTO, SICILY</span>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a class="s t ink" style="--x:179;--y:50;--c:#000" href="index.html">home</a>
+      <a class="s t ink" style="--x:340;--y:50;--c:#000" href="details.html">details</a>
+      <a class="s t ink" style="--x:537;--y:50;--c:#000" href="travel.html">travel</a>
+      <a class="s t ink" style="--x:722;--y:50;--c:#000" href="travel.html">where to stay</a>
+      <a class="s t ink" style="--x:991;--y:50;--c:#000" href="rsvp.html">rsvp</a>
+      <span class="s t ink soon" style="--x:1152;--y:50;--c:#000" title="coming soon">faq</span>
+      <a class="s t ink" style="--x:1301;--y:50;--c:#000" href="i-spy.html" aria-current="page">i spy</a>
+    </nav>
+    <i class="s hline" style="--x:122;--y:120;--w:1278"></i>
+    <i class="s vline" style="--x:122;--y:120;--h:2020"></i>
+  </header>
+  <main class="bd">
+    <h1 class="c title" style="--x:150;--y:160;--w:1230;--h:460" aria-label="I spy with my little eye">
+      <span class="a p ink" style="--x:20;--y:43.4;--fs:210;--ls:-0.05em">i Spy with</span>
+      <span class="a p ink" style="--x:142;--y:252.5;--fs:210;--ls:-0.05em"> My little Eye</span>
+    </h1>
+    <div class="g game">
+      <p class="s t ink cluel" style="--x:316;--y:636" aria-live="polite"><span aria-hidden="true">…</span><span id="clue"></span></p>
+      <p class="s t ink meta" style="--x:316;--y:672;--fs:14;--lh:18"><span id="count">0 of 17 found</span> <span aria-hidden="true">/</span> <button type="button" id="skip">another clue</button> <span aria-hidden="true">/</span> <button type="button" id="reset">start over</button></p>
+      <p class="s t ink meta how" style="--x:1010;--y:672;--fs:14;--lh:18"><span class="dk">drag things around. click one to see what it is.</span><span class="mb">tap one to see what it is. press and hold to move it.</span></p>
+    </div>
+    <div class="c wall" style="--x:100;--y:700;--w:1240;--h:1410;--mh:1429">
+      <button class="pc" type="button" data-id="small-polaroid" data-clue="the smallest polaroid" data-label="ryan on a summer day in cape cod" style="--x:193.2;--y:40.9;--w:119.1;--mx:8;--my:8;--mw:71.5;--z:1">
+        <img src="img/ispy/small-polaroid.webp" width="397" height="519" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="boat" data-clue="sunglasses on a boat" data-label="sunglasses on a boat" style="--x:841.2;--y:11.7;--w:286.2;--mx:176;--my:136;--mw:171.7;--z:2">
+        <img src="img/ispy/boat.webp" width="477" height="624" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="photo-booth" data-clue="four frames, one booth" data-label="the day we got engaged" style="--x:585.9;--y:251.8;--w:192.6;--mx:14;--my:352;--mw:115.6;--z:3">
+        <img src="img/ispy/photo-booth.webp" width="321" height="429" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="block-print" data-clue="a matchbox printed in black ink" data-label="our favorite restaurant in miami" style="--x:62;--y:823.8;--w:183;--mx:0;--my:892;--mw:109.8;--z:4">
+        <img src="img/ispy/block-print.webp" width="305" height="261" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="bar-pitti" data-clue="two words on green" data-label="our favorite restaurant" style="--x:179.3;--y:316.9;--w:121.2;--mx:6;--my:150;--mw:72.7;--z:5">
+        <img src="img/ispy/bar-pitti.webp" width="202" height="132" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="life-jacket" data-clue="a kid in a life jacket" data-label="life jacket" style="--x:620.4;--y:871.4;--w:158.4;--mx:10;--my:1092;--mw:95;--z:6">
+        <img src="img/ispy/life-jacket.webp" width="264" height="394" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="drake-ticket" data-clue="a ticket to see aubrey" data-label="our first concert" style="--x:330.6;--y:283.8;--w:283.8;--mx:0;--my:222;--mw:170.3;--z:7">
+        <img src="img/ispy/drake-ticket.webp" width="473" height="280" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="jr-receipt" data-clue="a train receipt from japan" data-label="our first trip to japan" style="--x:481.8;--y:0;--w:290.4;--mx:100;--my:0;--mw:174.2;--z:8">
+        <img src="img/ispy/jr-receipt.webp" width="484" height="326" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="rock" data-clue="a date written on sea glass" data-label="a treasure from fisher island" style="--x:846.2;--y:399;--w:105.6;--mx:287;--my:74;--mw:63.4;--z:9">
+        <img src="img/ispy/rock.webp" width="176" height="112" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="valentine" data-clue="a kiss on the cheek" data-label="valentine’s day in paris" style="--x:1010.4;--y:864.3;--w:171;--mx:128;--my:1098;--mw:102.6;--z:10">
+        <img src="img/ispy/valentine.webp" width="285" height="452" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="chez-janou" data-clue="more than 80 kinds of pastis" data-label="the best (or second best) chocolate mousse in the world" style="--x:76.1;--y:461.2;--w:186;--mx:150;--my:392;--mw:111.6;--z:11">
+        <img src="img/ispy/chez-janou.webp" width="310" height="477" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="polaroid-2-15" data-clue="the day after valentine’s" data-label="2.15.20" style="--x:298.2;--y:568.8;--w:160.8;--mx:24;--my:532;--mw:96.5;--z:12">
+        <img src="img/ispy/polaroid-2-15.webp" width="268" height="424" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="coaster" data-clue="something round and black" data-label="a record you can rest a drink on" style="--x:598.4;--y:516;--w:288.6;--mx:128;--my:590;--mw:173.2;--z:13">
+        <img src="img/ispy/coaster.webp" width="481" height="485" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="summer-2018" data-clue="lunch outside" data-label="summer 2018" style="--x:983.4;--y:472.3;--w:163.2;--mx:6;--my:712;--mw:97.9;--z:14">
+        <img src="img/ispy/summer-2018.webp" width="272" height="433" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="boarding-pass" data-clue="a seat in group 2" data-label="our first trip" style="--x:168.6;--y:883.6;--w:463.2;--mx:34;--my:940;--mw:277.9;--z:15">
+        <img src="img/ispy/boarding-pass.webp" width="772" height="345" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="luggage-tag" data-clue="a tag with handwriting on it" data-label="flower delivery from ian, circa 2018" style="--x:376.8;--y:1180.8;--w:328.8;--mx:140;--my:1290;--mw:197.3;--z:16">
+        <img src="img/ispy/luggage-tag.webp" width="548" height="275" alt="" draggable="false">
+      </button>
+      <button class="pc" type="button" data-id="wristband" data-clue="a wristband from the garden" data-label="harry’s house, madison square garden" style="--x:890.1;--y:746.2;--w:45.6;--mx:304;--my:386;--mw:27.4;--z:17">
+        <img src="img/ispy/wristband.webp" width="76" height="780" alt="" draggable="false">
+      </button>
+      <span class="cap" data-for="small-polaroid" aria-hidden="true" style="--x:193.2;--y:40.9;--w:119.1;--h:155.7;--mx:8;--my:8;--mw:71.5;--mh:93.4"><span>ryan on a summer day in cape cod</span></span>
+      <span class="cap" data-for="boat" aria-hidden="true" style="--x:841.2;--y:11.7;--w:286.2;--h:374.4;--mx:176;--my:136;--mw:171.7;--mh:224.6"><span>sunglasses on a boat</span></span>
+      <span class="cap" data-for="photo-booth" aria-hidden="true" style="--x:585.9;--y:251.8;--w:192.6;--h:257.4;--mx:14;--my:352;--mw:115.6;--mh:154.4"><span>the day we got engaged</span></span>
+      <span class="cap" data-for="block-print" aria-hidden="true" style="--x:62;--y:823.8;--w:183;--h:156.6;--mx:0;--my:892;--mw:109.8;--mh:94"><span>our favorite restaurant in miami</span></span>
+      <span class="cap" data-for="bar-pitti" aria-hidden="true" style="--x:179.3;--y:316.9;--w:121.2;--h:79.2;--mx:6;--my:150;--mw:72.7;--mh:47.5"><span>our favorite restaurant</span></span>
+      <span class="cap" data-for="life-jacket" aria-hidden="true" style="--x:620.4;--y:871.4;--w:158.4;--h:236.4;--mx:10;--my:1092;--mw:95;--mh:141.8"><span>life jacket</span></span>
+      <span class="cap" data-for="drake-ticket" aria-hidden="true" style="--x:330.6;--y:283.8;--w:283.8;--h:168;--mx:0;--my:222;--mw:170.3;--mh:100.8"><span>our first concert</span></span>
+      <span class="cap" data-for="jr-receipt" aria-hidden="true" style="--x:481.8;--y:0;--w:290.4;--h:195.6;--mx:100;--my:0;--mw:174.2;--mh:117.4"><span>our first trip to japan</span></span>
+      <span class="cap" data-for="rock" aria-hidden="true" style="--x:846.2;--y:399;--w:105.6;--h:67.2;--mx:287;--my:74;--mw:63.4;--mh:40.3"><span>a treasure from fisher island</span></span>
+      <span class="cap" data-for="valentine" aria-hidden="true" style="--x:1010.4;--y:864.3;--w:171;--h:271.2;--mx:128;--my:1098;--mw:102.6;--mh:162.7"><span>valentine’s day in paris</span></span>
+      <span class="cap" data-for="chez-janou" aria-hidden="true" style="--x:76.1;--y:461.2;--w:186;--h:286.2;--mx:150;--my:392;--mw:111.6;--mh:171.7"><span>the best (or second best) chocolate mousse in the world</span></span>
+      <span class="cap" data-for="polaroid-2-15" aria-hidden="true" style="--x:298.2;--y:568.8;--w:160.8;--h:254.4;--mx:24;--my:532;--mw:96.5;--mh:152.6"><span>2.15.20</span></span>
+      <span class="cap" data-for="coaster" aria-hidden="true" style="--x:598.4;--y:516;--w:288.6;--h:291;--mx:128;--my:590;--mw:173.2;--mh:174.6"><span>a record you can rest a drink on</span></span>
+      <span class="cap" data-for="summer-2018" aria-hidden="true" style="--x:983.4;--y:472.3;--w:163.2;--h:259.8;--mx:6;--my:712;--mw:97.9;--mh:155.9"><span>summer 2018</span></span>
+      <span class="cap" data-for="boarding-pass" aria-hidden="true" style="--x:168.6;--y:883.6;--w:463.2;--h:207;--mx:34;--my:940;--mw:277.9;--mh:124.2"><span>our first trip</span></span>
+      <span class="cap" data-for="luggage-tag" aria-hidden="true" style="--x:376.8;--y:1180.8;--w:328.8;--h:165;--mx:140;--my:1290;--mw:197.3;--mh:99"><span>flower delivery from ian, circa 2018</span></span>
+      <span class="cap" data-for="wristband" aria-hidden="true" style="--x:890.1;--y:746.2;--w:45.6;--h:468;--mx:304;--my:386;--mw:27.4;--mh:280.8"><span>harry’s house, madison square garden</span></span>
+    </div>
+  </main>
+  <footer class="ft ft-blue" style="--y:2140;--h:493">
+    <nav class="fnav" aria-label="Footer">
+      <a class="a t ink" style="--x:181;--y:33;--c:#000" href="index.html">home</a>
+      <a class="a t ink" style="--x:259;--y:132;--c:#000" href="details.html">details</a>
+      <a class="a t ink" style="--x:474;--y:33;--c:#000" href="travel.html">travel</a>
+      <a class="a t ink" style="--x:474;--y:129;--c:#000" href="travel.html">where to stay</a>
+      <a class="a t ink" style="--x:770;--y:75;--c:#000" href="rsvp.html">rsvp</a>
+      <span class="a t ink soon" style="--x:1055;--y:132;--c:#000" title="coming soon">faq</span>
+      <a class="a t ink" style="--x:1174;--y:55;--c:#000" href="i-spy.html" aria-current="page">i spy</a>
+    </nav>
+    <a class="a flogo" style="--x:181;--y:264;--w:112" href="index.html" aria-label="Back to home"><img src="img/logo.webp" alt="" width="448" height="312" loading="lazy"></a>
+    <a class="a t fmail" style="--x:189;--y:359" href="mailto:ianandryan27@gmail.com">ianandryan27<br class="d">@gmail.com</a>
+  </footer>
+</div>
+</div>
+<script src="js/ispy.js" defer></script>
+</body>
+</html>
