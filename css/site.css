@@ -29,7 +29,7 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3,p{margin:0;font-weight:400;font-size:inherit}
 i{display:block}
 
-.page{position:relative;container-type:inline-size;overflow:clip;background:var(--paper) url(../img/paper.webp) 0 0/400px 400px}
+.page{position:relative;min-height:100svh;container-type:inline-size;overflow:clip;background:var(--paper) url(../img/paper.webp) 0 0/400px 400px}
 .pg-travel,.pg-ispy{background:var(--sky) url(../img/paper-blue.webp) 0 0/400px 400px}
 .stage{position:relative;--u:calc(100vw / 1440)}
 @supports (width:1cqw){.stage{--u:calc(100cqw / 1440)}}
@@ -41,7 +41,7 @@ img.a,img.s{width:calc(var(--w) * var(--u))}
 /* ── type ── */
 .t{font-family:var(--mono);font-size:calc(var(--fs,20) * var(--u));line-height:calc(var(--lh,22) * var(--u));white-space:nowrap}
 .p{font-family:var(--hand);font-size:calc(var(--fs) * var(--u));letter-spacing:var(--ls,0);line-height:var(--lhr,1);white-space:pre;
-   padding:.5em .45em;margin:-.5em -.45em;font-kerning:normal}
+   padding:.5em .45em;margin:-.5em -.45em;font-kerning:normal;pointer-events:none}
 .bl{display:block}
 .bl + .bl{margin-top:calc(22 * var(--u))}
 .bl[style]{line-height:calc(var(--lh) * var(--u))}
@@ -108,6 +108,8 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .logo{width:calc(var(--w) * var(--u))}
   .hd .t{font-size:max(11px,calc(14 * var(--u)))}
   .hd .vert{font-size:max(10px,calc(14 * var(--u)))}
+  .hd .logo,.hd .nav a{z-index:20}
+  .hd .nav a{padding:calc(12 * var(--u)) calc(14 * var(--u));margin:calc(-12 * var(--u)) calc(-14 * var(--u))}
   .hline{width:calc(var(--w) * var(--u));height:1px;z-index:1}
   .vline{height:calc(var(--h) * var(--u));width:1px;z-index:1}
   .orn{left:auto;right:0}
@@ -228,8 +230,9 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .cap{left:calc(var(--mx) * var(--u));top:calc((var(--my) + var(--mh) + 4) * var(--u));width:calc(max(var(--mw),96) * var(--u));font-size:10.5px;line-height:1.3}
 
   /* ── rsvp ── */
-  .pg-rsvp .bd{min-height:max(calc(100svh - 150px),128vw);overflow:clip}
+  .pg-rsvp .stage{min-height:100svh;display:flex;flex-direction:column}
+  .pg-rsvp .bd{flex:1 0 auto;min-height:128vw;overflow:clip}
   .pg-rsvp .hero{position:static;--fit:1220;--gut:22px;width:auto;height:auto;margin:0}
   .pg-rsvp .hero h1{position:relative;left:auto;top:auto;z-index:1;margin:20px 0 0 22px;height:calc(680 * var(--u))}
-  .pg-rsvp .hero img{left:auto;top:auto;right:-6vw;bottom:0;width:150vw}
+  .pg-rsvp .hero img{left:12px;top:auto;bottom:0;width:auto;max-width:none;height:min(calc(100% - 20px - 235 * var(--u)),112vw)}
 }
