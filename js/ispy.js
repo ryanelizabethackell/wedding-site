@@ -31,6 +31,7 @@
   function place(pc) {
     var p = state.pos[mode()][pc.dataset.id] || [0, 0];
     [pc, caps[pc.dataset.id]].forEach(function (el) { if (el) { el.style.setProperty('--dx', p[0]); el.style.setProperty('--dy', p[1]); } });
+    pc.style.setProperty('--r', p[2] || 0);
   }
   function placeAll() { pieces.forEach(place); }
 
@@ -100,6 +101,7 @@
   function moveTo(pc, start, px, py) {
     var u = unit();
     var p = clamp(pc, start[0] + px / u, start[1] + py / u);
+    p[2] = start[2] || 0;
     state.pos[mode()][pc.dataset.id] = p; place(pc);
   }
 
@@ -151,16 +153,40 @@
       if (k) {
         e.preventDefault();
         var cur = state.pos[mode()][pc.dataset.id] || [0, 0];
-        state.pos[mode()][pc.dataset.id] = clamp(pc, cur[0] + k[0], cur[1] + k[1]); place(pc); pc.style.zIndex = ++topZ; save();
+        var np = clamp(pc, cur[0] + k[0], cur[1] + k[1]); np[2] = cur[2] || 0;
+        state.pos[mode()][pc.dataset.id] = np; place(pc); pc.style.zIndex = ++topZ; save();
       } else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(pc); }
     });
   });
 
+  /* shuffle: toss every piece into a random spot on the wall, a little crooked */
+  function animate() { wall.classList.add('anim'); setTimeout(function () { wall.classList.remove('anim'); }, 650); }
+  function shuffle() {
+    var m = mode(), u = unit(), w = wall.getBoundingClientRect(), W = w.width / u, H = w.height / u;
+    var cols = mq.matches ? 3 : 6, rows = Math.ceil(pieces.length / cols), cells = [], i, j, t;
+    for (i = 0; i < cols * rows; i++) cells.push(i);
+    for (i = cells.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = cells[i]; cells[i] = cells[j]; cells[j] = t; }
+    var zs = pieces.map(function (_, k) { return k; });
+    for (i = zs.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = zs[i]; zs[i] = zs[j]; zs[j] = t; }
+    pieces.forEach(function (pc, k) {
+      var bx = parseFloat(pc.style.getPropertyValue(m === 'm' ? '--mx' : '--x')) || 0, by = parseFloat(pc.style.getPropertyValue(m === 'm' ? '--my' : '--y')) || 0;
+      var pw = pc.offsetWidth / u, ph = pc.offsetHeight / u, c = cells[k];
+      var tx = (c % cols + .5) * W / cols - pw / 2 + (Math.random() - .5) * W / cols * .6;
+      var ty = (Math.floor(c / cols) + .5) * H / rows - ph / 2 + (Math.random() - .5) * H / rows * .6;
+      tx = Math.max(0, Math.min(W - pw, tx)); ty = Math.max(0, Math.min(H - ph - 24, ty));
+      state.pos[m][pc.dataset.id] = [Math.round(tx - bx), Math.round(ty - by), Math.round((Math.random() - .5) * 14)];
+      pc.style.zIndex = 30 + zs[k];
+    });
+    topZ = 30 + pieces.length;
+    animate(); placeAll(); save();
+  }
+
   document.getElementById('skip').addEventListener('click', function () { nextClue(true); });
+  document.getElementById('shuffle').addEventListener('click', shuffle);
   document.getElementById('reset').addEventListener('click', function () {
     state = { found: [], seen: [], pos: { d: {}, m: {} }, clue: null };
     pieces.forEach(function (pc) { pc.style.zIndex = ''; });
-    placeAll(); paint(); nextClue(false);
+    animate(); placeAll(); paint(); nextClue(false);
   });
   if (mq.addEventListener) mq.addEventListener('change', placeAll); else if (mq.addListener) mq.addListener(placeAll);
 
